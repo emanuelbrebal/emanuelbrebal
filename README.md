@@ -1,46 +1,35 @@
 # Emanuel Victor de Melo Brebal
 
-Full-stack developer building with LLMs and agents — PHP/Laravel and TypeScript/React/Node.js — open to remote roles.
+Full-stack developer working with Laravel, React and TypeScript, from the database to the screen. Open to remote roles in Brazil and abroad.
 
-I build and ship web products end to end: backend APIs, frontend interfaces, and the Docker setup in between. Nearly two years of experience across government systems and an AI-assisted EdTech SaaS. I also integrate LLMs into products, with guardrails and evals, and I'm doing undergraduate research on LLM resilience.
+**[Portfolio](https://emanuelbrebal.vercel.app/en/)** · [Portfólio em português](https://emanuelbrebal.vercel.app) · [Résumé (PDF)](https://emanuelbrebal.vercel.app/resume.pdf) · [LinkedIn](https://linkedin.com/in/emanuel-victor-brebal) · [Email](mailto:manu.brebal@gmail.com)
 
-## Availability
+Nearly two years of experience, internship included, building systems for the Alagoas state government and modules of a school management SaaS used in public schools.
 
-- 📍 Marechal Deodoro (Maceió metro area), Brazil — UTC−3, 1–2 hours ahead of US Eastern: full workday overlap with US teams
-- 🎓 B.Sc. in Information Systems, CESMAC — graduating by August 2027
-- 🗣️ Portuguese (native) · English (B2, certified)
-- ✅ Open to remote roles in Brazil and abroad
+## Projects
 
-## Tech stack
+Demos open with one click, no sign-up. The first load can take up to a minute.
 
-**AI:** LLM APIs (Anthropic, Groq), prompt engineering (system prompts, few-shot), agents and multi-agent workflows, tool use, structured output (JSON), guardrails, evals, Claude Code, Cursor, MCP
-**Backend:** PHP (Laravel), Node.js (NestJS), PostgreSQL, REST APIs, queues
-**Frontend:** TypeScript, React, React Native, Inertia, Tailwind
-**Tooling & DevOps:** Docker, Git, GitHub Actions, Pest, PHPStan, Linux
-**ML foundations:** classification, regression and clustering (coursework)
+- **Cravei!** ([live demo](https://cravei-demo.onrender.com), [code](https://github.com/emanuelbrebal/cravei-laravel)): raffle app that never sells the same number twice. Purchases lock the rows in PostgreSQL, always in the same order to avoid deadlocks, and a test fires parallel processes at the same number. *Laravel 12, Inertia, React 19, TypeScript, PostgreSQL.*
+- **Avisa Aí** ([live demo](https://community-safety-tool.onrender.com), [code](https://github.com/emanuelbrebal/community-safety-tool)): incident board for condos. Anonymous posts are protected on the server: the author's name never reaches the neighbors' browsers. *Laravel 12, Inertia, Vue 3, PostgreSQL.*
+- **Radar Mensal** ([live demo](https://monthly-radar-demo.onrender.com), private code): tracks deadlines of Brazilian government IT job exams. Queued web scraping, official sources take priority, and an optional LLM step returns validated JSON with the source of each field. *Laravel 13, Inertia, React 19, PostgreSQL.*
+- **OncoMente** ([code](https://github.com/emanuelbrebal/cancer-health-care-app), in progress): capstone for a real client, built on my own. Mobile app for cancer patients, web dashboard and an API with 70+ endpoints. The AI companion has guardrails: warning words bring up crisis lines before the message reaches the model. *React Native, NestJS, React, Prisma, PostgreSQL.*
 
-## Selected projects
+## Stack
 
-- **[OncoMente](https://github.com/emanuelbrebal/cancer-health-care-app)** — Oncology patients rarely get structured mental-health support during treatment. For my capstone project, built for a real client, I designed and built a mobile app and a web manager with an LLM-powered companion: a modular system prompt with few-shot examples, guardrails that route emergencies to crisis lines (CVV/SAMU) before the model and block cure promises and dosages, and an eval script with 5 personas, including a prompt-injection attempt. React Native + Expo, NestJS, Prisma, PostgreSQL (monorepo), 44 REST endpoints. In progress.
-- **[Radar Mensal](https://github.com/emanuelbrebal/monthly-radar)** — Brazilian IT civil-service exams (*concursos*) are scattered across aggregator sites and official pages, each with its own deadlines. I built a single-user tracker: a queued pipeline scrapes 3 sources, deduplicates and puts every deadline on a calendar, and an optional LLM step (Anthropic API with web search) fills data gaps as schema-validated JSON with a source and a confidence level per field. Laravel 13, Inertia, React 19, PostgreSQL; 109 Pest tests and CI. Built with Claude Code from specs and a `CLAUDE.md`. In personal use.
-- **[Vitor Finance](https://github.com/emanuelbrebal/vitor-finance)** — Most finance trackers record spending but don't prevent it. I'm building a personal finance SaaS around a CSV-import MVP and an anti-impulse wishlist that adds friction before purchases. TypeScript, React, Node.js. In development.
+- **Back end:** PHP, Laravel, Node.js, NestJS, PostgreSQL, Prisma, REST APIs, queues
+- **Front end:** TypeScript, React, React Native, Vue 3, Inertia, Tailwind
+- **AI:** LLM APIs, tool use, structured output, guardrails, evals, MCP
+- **Tooling:** Docker, Git, GitHub Actions, Pest, Linux
+- **Learning:** Java
 
-## Research
+## How I work with AI
 
-- **AgentShield IA** — Undergraduate research at CESMAC (Programa Semente, November 2026–present): a platform that simulates attacks and defenses to evaluate the resilience of LLMs.
+Specs come before code, a `CLAUDE.md` gives the agent the project's rules, and generated code goes through tests and review. Architecture decisions are mine. I also build my own Claude Code skills and agents.
 
-Also on my GitHub:
-- **[Ação entre Amigos](https://github.com/emanuelbrebal/acao-entre-amigos-laravel)** (raffle management)
-- **[Nutriflow](https://github.com/emanuelbrebal/nutriflow-app)** (SaaS for nutritionists, early development)
-- **[ComunidadeAlerta](https://github.com/emanuelbrebal/community-safety-tool)** (community safety forum)
+## About
 
-## How I work
-
-I treat AI as part of the engineering process, not a shortcut. Specs come before code (spec-driven development), a `CLAUDE.md` gives the coding agent the project's rules, AI-generated code goes through review as a quality gate, and humans own the architecture decisions. This came from real production work — it's how I contributed to an EdTech SaaS under tight timelines without sacrificing code quality.
-
-I also build my own AI tooling in Claude: 10+ skills and agents, led by `/aprimorar`, a prompt-engineering skill that turns a raw prompt into a structured one (persona, context, verifiable task, acceptance criteria). Around it: forks for code and image generation, research skills that report confidence levels, and a four-reviewer panel in the LLM Council pattern.
-
-## Contact
-
-- 💼 LinkedIn: [linkedin.com/in/emanuel-victor-brebal](https://linkedin.com/in/emanuel-victor-brebal)
-- 📧 Email: [manu.brebal@gmail.com](mailto:manu.brebal@gmail.com)
+- 📍 Marechal Deodoro, Alagoas, Brazil (UTC−3)
+- 🎓 B.S. in Information Systems, CESMAC, expected August 2027
+- 🔬 Undergraduate research at AgentShield IA: attacks on language models and how to defend them
+- 🗣️ Portuguese (native), English (B2, certified)
